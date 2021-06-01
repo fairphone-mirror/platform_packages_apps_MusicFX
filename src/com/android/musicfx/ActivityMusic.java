@@ -312,10 +312,10 @@ public class ActivityMusic extends Activity implements OnSeekBarChangeListener {
             Log.v(TAG, effect.name.toString() + ", type: " + effect.type.toString());
 
             if (effect.type.equals(AudioEffect.EFFECT_TYPE_VIRTUALIZER)) {
-                mVirtualizerSupported = true;
+                mVirtualizerSupported = false;
                 mVirtualizerIsHeadphoneOnly = !isVirtualizerTransauralSupported();
             } else if (effect.type.equals(AudioEffect.EFFECT_TYPE_BASS_BOOST)) {
-                mBassBoostSupported = true;
+                mBassBoostSupported = false;
             } else if (effect.type.equals(AudioEffect.EFFECT_TYPE_EQUALIZER)) {
                 mEqualizerSupported = true;
             } else if (effect.type.equals(AudioEffect.EFFECT_TYPE_PRESET_REVERB)) {
